@@ -6,7 +6,7 @@ The `CLNCS` program compares the nDCG values of different variants of algorithms
 
 The command to execute this program is the following:
 ```
-java -jar contact-rec-axioms.jar ewc2 train test algorithmsFile outputDirectory directed recLength printRecs
+java -jar contact-rec-axioms.jar clncs train test algorithmsFile outputDirectory directed weighted recLength printRecs
 ```
 where
 * `train`: is the file containing the training graph.
