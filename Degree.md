@@ -11,7 +11,7 @@ java -jar contact-rec-axioms.jar degree train test algorithmsFile outputDirector
 where
 * `train`: is the file containing the training graph.
 * `test`: is the file containing the test edges.
-* `algorithmsFile`: is the XML file containing the algorithms to compare.
+* `algorithmsFile`: is the XML file containing the algorithms to compare (see [conf. files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration-files)).
 * `outputDirectory` a directory where to store the recommendations and the comparison file.
 * `directed`: `true` if the graph is directed, `false` otherwise.
 * `weighted`: `true` if the graph has weights, `false` otherwise. If `true`, both weighted and unweighted variants will be executed
