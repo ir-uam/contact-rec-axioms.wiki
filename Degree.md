@@ -1,6 +1,6 @@
 ## Description
 
-The `Degree` program compares the nDCG values of different variants of algorithms with the average degree of the recommended users. In the case of directed graphs, it computes the in-degree, out-degree and the combined degree of the candidate users.
+The `Degree` program compares the nDCG values of different variants of algorithms with the average degree of the recommended users. In the case of directed graphs, it computes the in-degree, out-degree and the combined degree of the candidate users. This program can be used to generate Figure 3(b).
 
 ## Execution
 
