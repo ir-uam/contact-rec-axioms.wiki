@@ -11,7 +11,7 @@ java -jar contact-rec-axioms.jar ndc train test algorithmsFile outputDirectory d
 where
 * `train`: is the file containing the training graph.
 * `test`: is the file containing the test edges.
-* `algorithmsFile`: is the XML file containing the algorithms to compare. Only algorithms which have variants without term discrimination will be executed. The methods which have those variants are:
+* `algorithmsFile`: is the XML file containing the algorithms to compare (see [conf. files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration-files)). Only algorithms which have variants without term discrimination will be executed. The methods which have those variants are:
     * `BM25`
     * `EBM25`
     * `QLJM`
