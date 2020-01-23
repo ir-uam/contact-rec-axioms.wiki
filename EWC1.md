@@ -10,7 +10,7 @@ java -jar contact-rec-axioms.jar ewc1 train test algorithmsFile outputDirectory 
 where
 * `train`: is the file containing the training graph.
 * `test`: is the file containing the test edges.
-* `algorithmsFile`: is the XML file containing the algorithms to compare
+* `algorithmsFile`: is the XML file containing the algorithms to compare (see [conf. files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration-files))
 * `outputDirectory` a directory where to store the recommendations and the comparison file.
 * `directed`: `true` if the graph is directed, `false` otherwise.
 * `recLength`: the maximum number of recommended people for each target user (in our experiments, 10)
