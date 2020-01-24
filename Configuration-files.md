@@ -58,7 +58,7 @@ Each individual parameter is defined by three fields: its name (field `name`), i
 </params>
 ```
 
-The name of the parameter depends on the algorithm. We include in the repository a file named `conf\fullgrid.xml` which contains a configuration example for each algorithm, so the names of the parameters are easy to obtain.
+The name of the parameter depends on the algorithm. We include in the repository two files named `conf\fullgrid-dir.xml` and `conf\fullgrid-undir.xml` which contain a configuration example for each algorithm (for directed/undirected graphs), so the names of the parameters are easy to obtain.
 
 The type determines which variable type will be used to define the parameters. We provide the following types:
 
