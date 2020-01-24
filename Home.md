@@ -2,7 +2,7 @@ In this Wiki, we will provide the detailed descriptions of the different program
 
 We divide the descriptions in two parts:
 #### Files
-* [Configuration Files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration files)
+* [Configuration Files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration%20files)
 * [Output](https://github.com/ir-uam/contact-rec-axioms/wiki/Output)
 #### Programs
 * [EWC1](https://github.com/ir-uam/contact-rec-axioms/wiki/EWC1)
