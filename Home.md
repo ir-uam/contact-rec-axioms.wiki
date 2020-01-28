@@ -1,9 +1,9 @@
-In this Wiki, we will provide the detailed descriptions of the different programs which we have developed for the paper.
+Welcome to our wiki!
+In this wiki, we provide detailed descriptions of the programs we developed to run the experiments for our paper.
 
+### Table of Contents
 We divide the descriptions in two parts:
-#### Files
-* [Configuration Files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration%20files)
-* [Output](https://github.com/ir-uam/contact-rec-axioms/wiki/Output)
+
 #### Programs
 * [EWC1](https://github.com/ir-uam/contact-rec-axioms/wiki/EWC1)
 * [EWC2](https://github.com/ir-uam/contact-rec-axioms/wiki/EWC2)
@@ -12,3 +12,7 @@ We divide the descriptions in two parts:
 * [CLNCS](https://github.com/ir-uam/contact-rec-axioms/wiki/CLNCS)
 * [Degree](https://github.com/ir-uam/contact-rec-axioms/wiki/Degree)
 * [Validation](https://github.com/ir-uam/contact-rec-axioms/wiki/Validation)
+
+#### Files
+* [Configuration Files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration%20files)
+* [Output](https://github.com/ir-uam/contact-rec-axioms/wiki/Output)
