@@ -6,4 +6,6 @@
 5. [CLNCS](https://github.com/ir-uam/contact-rec-axioms/wiki/CLNCS)
 6. [Degree](https://github.com/ir-uam/contact-rec-axioms/wiki/Degree)
 7. [Validation](https://github.com/ir-uam/contact-rec-axioms/wiki/EWC1)
-## Others
+## Files
+1. [Configuration files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration files)
+2. [Output](https://github.com/ir-uam/contact-rec-axioms/wiki/Output)
