@@ -1,8 +1,9 @@
-Welcome to our wiki!
-In this wiki, we provide detailed descriptions of the programs we developed to run the experiments for our paper.
+Welcome to our Wiki!
+
+In this Wiki, we provide detailed descriptions of the programs we developed to run the experiments for our paper.
 
 ### Table of Contents
-We divide the wiki in two different parts: the first one describes each program, and the second, the input and output files which are used by them.
+We divide the Wiki in two different parts: the first one describes each program, and the second, the input and output files which are used by them.
 
 #### Programs
 * [EWC1](https://github.com/ir-uam/contact-rec-axioms/wiki/EWC1)
