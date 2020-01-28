@@ -7,5 +7,5 @@
 6. [Degree](https://github.com/ir-uam/contact-rec-axioms/wiki/Degree)
 7. [Validation](https://github.com/ir-uam/contact-rec-axioms/wiki/EWC1)
 ## Files
-1. [Configuration files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration files)
+1. [Configuration files](https://github.com/ir-uam/contact-rec-axioms/wiki/Configuration%20files)
 2. [Output](https://github.com/ir-uam/contact-rec-axioms/wiki/Output)
